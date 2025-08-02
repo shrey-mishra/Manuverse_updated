@@ -1,0 +1,26 @@
+{
+    "version": 2,
+    "name": "manuverse-ai-frontend",
+    "buildCommand": "cd frontend && npm install && npm run build",
+    "outputDirectory": "frontend/build",
+    "installCommand": "cd frontend && npm install",
+    "framework": "create-react-app",
+    "rewrites": [
+        {
+            "source": "/static/(.*)",
+            "destination": "/static/$1"
+        },
+        {
+            "source": "/(.*)",
+            "destination": "/index.html"
+        }
+    ],
+    "env": {
+        "REACT_APP_API_URL": "https://your-backend-url.vercel.app"
+    },
+    "build": {
+        "env": {
+            "REACT_APP_API_URL": "https://your-backend-url.vercel.app"
+        }
+    }
+}

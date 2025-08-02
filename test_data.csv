@@ -1,0 +1,11 @@
+Date,Product,Quantity,Defects,Cost,Location
+2024-01-01,Product A,100,5,1500,Plant 1
+2024-01-02,Product B,75,3,1200,Plant 2
+2024-01-03,Product A,120,8,1800,Plant 1
+2024-01-04,Product C,90,2,1350,Plant 3
+2024-01-05,Product B,85,4,1400,Plant 2
+2024-01-06,Product A,110,6,1650,Plant 1
+2024-01-07,Product C,95,1,1425,Plant 3
+2024-01-08,Product B,80,5,1300,Plant 2
+2024-01-09,Product A,105,7,1575,Plant 1
+2024-01-10,Product C,88,3,1320,Plant 3 
